@@ -1,0 +1,14 @@
+HACK SYMBOL TABLE - ADARSH ANAND
+Roll Number: 2501730393 | K = 93 | K mod 3 = 0
+
+[LABELS]
+DRAW_BOX = 10
+KEY_PRESSED = 8
+KEY_RELEASED = 4
+MAIN_LOOP = 0
+ROW_LOOP = 18
+
+[VARIABLES]
+color = 16
+row_addr = 17
+rows_left = 18
