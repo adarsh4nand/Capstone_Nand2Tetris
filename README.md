@@ -1,4 +1,4 @@
-# Nand to Tetris Capstone — Make the Computer Draw a Box
+# Nand to Tetris Capstone — Make the Computer Draw a Box -
 
 **Name:** Adarsh Anand  
 **Roll Number:** 2501730393  
