@@ -1,10 +1,9 @@
 # Nand to Tetris Capstone — Make the Computer Draw a Box
 
-**Student:** Adarsh Anand  
-**University Roll Number:** 2501730393  
+**Name:** Adarsh Anand  
+**Roll Number:** 2501730393  
 **Personal parameter:** K = 93  
-**Course:** Nand to Tetris – I (ETCCNT301)  
-**University:** K.R. Mangalam University
+**Course:** Nand to Tetris – I
 
 ## 1. Project overview
 
